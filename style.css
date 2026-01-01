@@ -1,0 +1,14 @@
+div#progress {
+    width: 100dvw;
+    height: 100dvh;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 15dvw;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
